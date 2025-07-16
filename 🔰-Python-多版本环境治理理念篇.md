@@ -1,7 +1,7 @@
 Welcome to the python-env-governance wiki!
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Python 多版本环境治理理念篇</h1>
+<!--StartFragment--><html><head></head><body><h1>🔰 Python 多版本环境治理理念篇</h1>
 <blockquote>
 <p>本页是 GitHub 仓库 <a href="https://github.com/love530love/python-env-governance">python-env-governance</a> 的 Wiki 页面之一，用于介绍该项目核心理念：<strong>三维治理 / 四级隔离 / 五项自治原则</strong>，是整套实用 Python 环境治理框架的基石。</p>
 </blockquote>
